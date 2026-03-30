@@ -1,5 +1,5 @@
 const registerUser=require('./publisher');
-require('./subscriber');// 👈 very important (register listener)
+require('./subscriber');// 👈 very important (registering listener)
 
 registerUser({
     name:"Venya",
