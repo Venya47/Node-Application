@@ -5,7 +5,7 @@ const nodemailer=require('nodemailer');
 const transporter=nodemailer.createTransport({
     service:'gmail',
     auth: {
-        user:'venyab05@gmail.com',// 🔁 change
+        user:'venyab05@gmail.com',// change
         pass:'lhlw pyty qbkc fqde'//  use app password (generated)
     }
 });
@@ -19,11 +19,11 @@ await transporter.sendMail({
             from:'venyab05@gmail.com',
             to:user.email,
             subject:'Welcome!',
-            text:`Hello${user.name}, welcome! 🎉`
+            text:`Hello${user.name}, welcome!`
         });
 
-console.log("Email sent successfully!");
+        console.log("Email sent successfully!");
     }catch (err) {
-console.log("Email error:",err);
+c       onsole.log("Email error:",err);
     }
 });
